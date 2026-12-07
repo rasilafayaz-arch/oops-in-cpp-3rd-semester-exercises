@@ -2,7 +2,7 @@
 
 [![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Standard](https://img.shields.io/badge/standard-C%2B%2B11-blue)](https://en.cppreference.com/w/cpp/11)
-[![Programs](https://img.shields.io/badge/programs-32-success)](#-all-programs)
+[![Programs](https://img.shields.io/badge/programs-success)](#-all-programs)
 [![Build](https://img.shields.io/badge/compiles-warning--free-brightgreen)](#-build-and-run)
 
 Complete solutions to the **Object-Oriented Programming with C++** lab assignments.
